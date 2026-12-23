@@ -28,7 +28,37 @@ module.exports = {
   MUSIC_PLAYER_AUDIO_LIST: [
     // 示例音乐列表。除了以下配置外，还可配置歌词，具体配置项看此文档 https://aplayer.js.org/#/zh-Hans/
     {
-      name: '风を共に舞う気持ち',
+    name: '演员',
+    artist: '薛之谦',
+    url: 'https://music.163.com/song/media/outer/url?id=32507038.mp3',
+    cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg' // 
+  },
+  {
+    name: '丑八怪',
+    artist: '薛之谦',
+    url: 'https://music.163.com/song/media/outer/url?id=27808044.mp3',
+    cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
+  },
+  {
+    name: '绅士',
+    artist: '薛之谦',
+    url: 'https://music.163.com/song/media/outer/url?id=32507040.mp3',
+    cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
+  },
+  {
+    name: '认真的雪',
+    artist: '薛之谦',
+    url: 'https://music.163.com/song/media/outer/url?id=169185.mp3',
+    cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
+  },
+  {
+    name: '刚刚好',
+    artist: '薛之谦',
+    url: 'https://music.163.com/song/media/outer/url?id=415792881.mp3',
+    cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
+  },
+  {
+    name: '风を共に舞う気持ち',
     artist: 'Falcom Sound Team jdk',
     url: 'https://music.163.com/song/media/outer/url?id=731419.mp3',
     cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
