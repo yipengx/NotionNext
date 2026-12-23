@@ -36,7 +36,7 @@ module.exports = {
   {
     name: '丑八怪',
     artist: '薛之谦',
-    url: 'https://music.163.com/song/media/outer/url?id=27808044.mp3',
+    url: 'https://music.163.com/#/song?id=27808044',
     cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
   },
   {
