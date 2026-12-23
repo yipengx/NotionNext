@@ -30,7 +30,7 @@ module.exports = {
   {
     name: '我们向往着哪里',
     artist: '网易云',
-    url: 'https://music.163.com/song/media/outer/url?id=27646205.mp3',
+    url: 'https://music.163.com/song/media/outer/url?id=490602330.mp3',
     cover: 'https://p2.music.126.net/kn6ugISTonvqJh3LHLaPtQ==/599233837187278.jpg'
   },
   {
